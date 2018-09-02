@@ -8,7 +8,7 @@ program images:![](       web-technologies/ICP2/task2prg.PNG     )
       
     
 output:
-web-technologies/ICP2/Capture.PNG
+![](https://github.com/praveenpoluri/web-technologies/blob/master/ICP2/Capture.PNG)
 
       
     
