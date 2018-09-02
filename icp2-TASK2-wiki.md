@@ -3,7 +3,12 @@ TASK2:
 Page which looks similar to the shown mockup created using the given images and made image responsive using container.
 Changed the color of headings NAME and DESIGNION with given color codes and font style as RAMBLA.Made the screen responsive using bootstrap tools xs,sm,lr etc.
 program images:![](       web-technologies/ICP2/task2prg.PNG     )
+![](web-technologies/ICP2/task2prg2.PNG)
 
-      web-technologies/ICP2/task2prg2.PNG
+      
     
 output:
+web-technologies/ICP2/Capture.PNG
+
+      
+    
