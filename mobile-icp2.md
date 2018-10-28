@@ -17,5 +17,6 @@ f.After filling the details, when we click the 'ORDER' button has clicked, then 
 
 Also added radio and check box buttons with linear layout in my application.
 
-# 
+ Home page has option to select pizza or coffee to be ordered.
+
 
