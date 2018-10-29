@@ -15,8 +15,13 @@ e.When clicked on 'GO TO ORDER' button, the screen will navigate back to order s
 
 f.After filling the details, when we click the 'ORDER' button has clicked, then email with the summary of the order will be displayed.
 
+
 Also added radio and check box buttons with linear layout in my application.
 
  Home page has option to select pizza or coffee to be ordered.
+
+# Homepage design in xml
+
+
 
 
