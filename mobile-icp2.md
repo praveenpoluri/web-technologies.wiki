@@ -25,6 +25,22 @@ Also added radio and check box buttons with linear layout in my application.
 ### Homepage java
 ![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(18).png)
 ### coffee order page xml design
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(14).png)
+### coffee order java
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(20).png)
+### pizza order page xml
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(11).png)
+## input home screen
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(15).png)
+## pizza order screen
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(16).png)
+## coffee order screen
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(14).png)
+## order summary to mail
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(17).png)
+
+
+
 
 
 
