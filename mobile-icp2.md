@@ -23,6 +23,7 @@ Also added radio and check box buttons with linear layout in my application.
 # Homepage design in xml
 ![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(13).png)
 # Homepage java
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(18).png)
 
 
 
