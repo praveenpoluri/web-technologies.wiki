@@ -21,7 +21,9 @@ Also added radio and check box buttons with linear layout in my application.
  Home page has option to select pizza or coffee to be ordered.
 
 # Homepage design in xml
-![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(19).png)
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobicp2/Screenshot%20(13).png)
+# Homepage java
+
 
 
 
