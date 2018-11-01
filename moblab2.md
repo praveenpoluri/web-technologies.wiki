@@ -43,4 +43,13 @@ It redirects you to login activity .
 ![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/xml2.JPG)
 social login java file using facebook.
 ![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/code2.JPG)
-
+social login java extension file through google
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/code3.JPG) 
+ xml page for  styling
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/Xml.JPG)
+###OUTPUT
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/app1.JPG)
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/app2.JPG)
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/App3.JPG)
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/App4.JPG)
+![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/App5.JPG)
