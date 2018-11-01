@@ -25,4 +25,4 @@ Generated twitter consumer key and tokens by login through developers.twitter.
 ### output
 ![](https://github.com/praveenpoluri/web-technologies/blob/master/source/mobilelab1/output.PNG)
 
-
+## Note:I don't have twitter account so,i used my friend's account.
