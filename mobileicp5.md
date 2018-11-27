@@ -38,6 +38,38 @@ iv.database:
 
 #TASK2
 ##objective:
+To create employee and employer activaty and adding new labels like update and delete to these activities.
+
+
+i.XML design for Homepage
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/mainactxml.png)
+
+ii.corresponding java code for homepage
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/mainactjava.png)
+
+iii.xml layout for employee activity
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/empactxml.png)
+iv.corresponding java code for employee activity
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/empactjava.png)
+v.xml layout for employer activity
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/employeractxml.png)
+vi.corresponding java code for employer activity
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/employeractjava.png)
+vii.xml layout to display list of employees
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/emplistxml.png)
+#Output:
+i.Homepage:
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/homeop.png)
+ii.employee activity output:
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/employeeop.png)
+iii.employer activity 
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/employerop.png)
+iv.output toshow update functionality:
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/opupdate.png)
+v.delete:
+![](https://github.com/praveenpoluri/web-technologies/blob/master/mobile%20icp5/source/employer%20source/opdel.png)
+
+
 
 
 
