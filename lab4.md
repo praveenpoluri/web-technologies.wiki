@@ -38,3 +38,23 @@ Home.
 Camera.
 
 Maps.
+
+i.xml layout for home activity.
+
+
+ii.java code for home activity.
+
+
+iii.xml layout for login page.
+
+iv.java  code for login page.
+
+v.xml layout for maps activity
+
+
+vi.java code for maps activity
+
+vii.xml layout for register
+
+viii.java code for register activity
+
