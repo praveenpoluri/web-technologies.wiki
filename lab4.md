@@ -40,21 +40,52 @@ Camera.
 Maps.
 
 i.xml layout for home activity.
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/menuxml.png)
 
 
 ii.java code for home activity.
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/homejava.PNG)
 
 
 iii.xml layout for login page.
 
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/loginxml.png)
+
 iv.java  code for login page.
 
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/loginjava.PNG)
+
 v.xml layout for maps activity
+
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/mapxml.png)
 
 
 vi.java code for maps activity
 
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/mapjava.PNG)
+
 vii.xml layout for register
+
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/regxml.png)
 
 viii.java code for register activity
 
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/regjava.PNG)
+
+ix.xml for camera
+
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/camxml.png)
+
+x.java code for camera
+
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/camerajava.PNG)
+
+## output
+
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/loginop.png)
+
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/menuop.png)
+
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/mapop.png)
+
+![](https://github.com/praveenpoluri/web-technologies/blob/master/lab4/lab4doc/camop.png)
